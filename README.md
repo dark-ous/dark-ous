@@ -103,37 +103,3 @@ My current focus is reliable AI systems, strong systems fundamentals, and gettin
   <img src="https://img.shields.io/badge/WSL-4D4D4D?style=for-the-badge&logo=linux&logoColor=white" alt="WSL"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
-
----
-
-## Areas of Interest
-
-```text
-Artificial Intelligence
-├── Large Language Models
-├── AI Agents
-├── Retrieval-Augmented Generation
-├── Embeddings & Vector Search
-├── Fine-Tuning
-└── Computer Vision
-
-Software Engineering
-├── Backend Architecture
-├── API Design
-├── Database Systems
-├── Authentication & Security
-└── Distributed Systems
-
-Systems
-├── Modern C++
-├── Networking
-├── Linux
-├── Concurrency
-└── Performance Engineering
-
-Infrastructure
-├── Docker
-├── AWS
-├── CI/CD
-├── Reverse Proxies
-└── Production Deployment
