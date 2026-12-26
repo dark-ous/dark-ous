@@ -1,24 +1,139 @@
 # Hi, I'm Sandeep
 
-I'm a computer science student at VIT Pune. I build AI agents and the backend systems around them, mostly in Python and TypeScript, with some C++.
+### CS Student at VIT Pune | AI Engineering | Full-Stack | Systems
 
-## Projects
+I build AI agents, backend systems and web apps, and I like understanding how things work underneath, from TLS sockets to model training.
 
-**[workBNCH](https://github.com/dark-ous/workBNCH)**: turns incoming emails into structured, tracked tasks.
-Screens each message for prompt injection and creates no duplicates when an email arrives twice. In a benchmark of 200 generated requests, the rule-based extractor got 192 right.
-<br><sub>Python · FastAPI · PostgreSQL · Next.js</sub>
+My current focus is reliable AI systems, strong systems fundamentals, and getting software from development into production.
 
-**[Inci](https://github.com/dark-ous/inci)**: a read-only on-call agent that finds the root cause of errors in your logs.
-Checks every quote it cites against what it was shown, and drafts a pull request when code can fix the problem.
-<br><sub>Python · Claude and Gemini APIs · Docker · Kubernetes</sub>
+---
 
-**[CloudCli](https://github.com/dark-ous/CloudCli)**: a Google Drive command-line client.
-Runs on an HTTP/1.1 client I built over TLS sockets, with OAuth 2.0 and PKCE sign-in.
-<br><sub>C++20 · Asio · OpenSSL</sub>
+## About Me
 
-## Open source
+- Building with Python, TypeScript, JavaScript and C++
+- Exploring LLM agents, RAG, embeddings, fine-tuning and model deployment
+- Interested in networking, distributed systems, Linux and cloud infrastructure
+- Contributing to open source, with merged pull requests in [Crest](https://github.com/andrealo20/crest)
 
-I contribute to [Crest](https://github.com/andrealo20/crest), a Dynamic Island for Windows and macOS built with Tauri, Rust and React. Merged so far:
+---
 
-- [LeetCode integration](https://github.com/andrealo20/crest/pull/51), with a streak and activity heatmap
-- [Global shortcut](https://github.com/andrealo20/crest/pull/117) to complete the current task
+## Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
+
+---
+
+## AI / Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+</p>
+
+`LLMs` · `AI Agents` · `RAG` · `Embeddings` · `Fine-tuning` · `Computer Vision` · `Vector Search`
+
+---
+
+## Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte"/>
+  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/>
+</p>
+
+---
+
+## Backend
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
+</p>
+
+---
+
+## Databases
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+</p>
+
+`PostgreSQL` · `pgvector` · `Redis` · `Database Design` · `ORMs`
+
+---
+
+## Cloud & DevOps
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+---
+
+## Systems & Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
+  <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white" alt="OpenSSL"/>
+  <img src="https://img.shields.io/badge/WSL-4D4D4D?style=for-the-badge&logo=linux&logoColor=white" alt="WSL"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+---
+
+## Areas of Interest
+
+```text
+Artificial Intelligence
+├── Large Language Models
+├── AI Agents
+├── Retrieval-Augmented Generation
+├── Embeddings & Vector Search
+├── Fine-Tuning
+└── Computer Vision
+
+Software Engineering
+├── Backend Architecture
+├── API Design
+├── Database Systems
+├── Authentication & Security
+└── Distributed Systems
+
+Systems
+├── Modern C++
+├── Networking
+├── Linux
+├── Concurrency
+└── Performance Engineering
+
+Infrastructure
+├── Docker
+├── AWS
+├── CI/CD
+├── Reverse Proxies
+└── Production Deployment
